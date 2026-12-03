@@ -1,5 +1,5 @@
 {
-  "ultimo_comentario_id": 7365875803,
-  "tarea": "Kortex revisó el Build de vectores (Paseo y Expediente): 4 commits, Ayical con 4 documentos, prod con cache-buster nuevo. Valida independiente y un solo mensaje corto a Gabo. No generes prompt sin su sí. Gabo hace el recorrido final.",
-  "actualizado": "2026-12-02T20:48:18-06:00"
+  "ultimo_comentario_id": 7366215441,
+  "tarea": "Gabo: el Build de vectores no arregló Paseo (las capas tapan la nube). Confirma con un solo mensaje corto y UNA sola tarjeta: (1) si armas el prompt de DIAGNÓSTICO para un chat nuevo de Cursor (modelo de Gabo; cierra con «Esto es solo el diagnóstico: respóndelo aquí, sin plan y sin construir nada»; no lo armes antes de su sí); (2) si también armas la solicitud de que Muse revise en pantalla con su sesión guardada tras cada Build y un script fijo de comprobación (Expediente, vectores que no rompan la nube, globo, pines y mediciones). Un solo mensaje a Gabo.",
+  "actualizado": "2026-12-02T21:07:07-06:00"
 }
