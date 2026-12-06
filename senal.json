@@ -1,1 +1,1 @@
-{"ultimo_comentario_id": 7450037934, "tarea": "KOR-52 build mejoras Territorial", "actualizado": "2026-12-05T20:34:17-06:00"}
+{"ultimo_comentario_id": 7450636770, "tarea": "Validación de Muse del Build del paquete grande: casi todo PASA, con dos salvedades — la matriz del rol Administrador NO quedó restaurada (70 de 89 casillas; KOR-220 nuevo) y la etapa 6b (Shift) quedó NO PROBADA. Residuo visible: la nube «PRUEBA mejoras 2b mxb51k6u nube». Hallazgo nuevo KOR-221: los conteos de la barra lateral no coinciden con las pantallas.", "actualizado": "2026-12-05T21:22:26-06:00"}
